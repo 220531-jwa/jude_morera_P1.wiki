@@ -14,3 +14,11 @@ Yesterday: getting database up to par and interesting these long requirements; c
 Today: Probably making html pages; makes most sense to create the fields we need then the code to read/write to it
 
 Roadblocks: the size of this project, plus I'm a bit rusty in html
+
+# Day 3 (6/27)
+
+'Yesterday'(weekend): worked on the account DAO and such, to pull the Request info in the app.
+
+Today: hoping to figure out to have an actual 'log in' instead of just a gated page change. Cookies, Queries, Session/Tokens all possible routes.
+
+Roadblocks: persisting the "login", so that after moving to the 'homepage', the user 'stays logged in'.
