@@ -29,4 +29,4 @@ Yesterday: Implemented a persistent login with automatic pulling of all an emplo
 
 Today: Next step is a form for submitting a new request; implemented via a navbar taking to another page (the new page is made, just need to finish up the form).
 
-Roadblocks: So far, dates. Might need to get creative to have html/bootstraps handle date+time.
+Roadblocks: So far, dates. Might need to get creative to have html/bootstraps handle date+time; also, oddities in GET method not working so POST has to be used.
