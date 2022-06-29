@@ -33,7 +33,7 @@ Roadblocks: So far, dates. Might need to get creative to have html/bootstraps ha
 
 # Day 5 (6/29)
 
-Yesterday: finished the ability to pose new requests, started working on Manager login.
+Yesterday: finished the ability to post new requests, started working on Manager login.
 
 Today:
 * Make the manager page actually have content; It will need to be able to see all requests from all users, and modify+update the status code (accept/deny).
