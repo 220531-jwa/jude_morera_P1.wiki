@@ -38,8 +38,10 @@ Yesterday: finished the ability to pose new requests, started working on Manager
 Today:
 * Make the manager page actually have content; It will need to be able to see all requests from all users, and modify+update the status code (accept/deny).
 * Should add ability to Employee-Request page to update a grade on a request with status code awaiting grade, and update the status to graded, awaiting manager review. 
-* 
+* next steps: 
+     1.  Instead of the primary-key ints for users/types/etc. should actually pull the respective names; this will require more endpoints and json sending I guess. 
+     2. Along with that, the derived info such as showing the calculated expected reimbursement = cost * type's percent, except I also need to implement that business rule of $1000 - 'Pending'(whatever that means) - 'Awarded'; guess this means a new html field to display the available as well.
+     3. Give manager screen ability to mark urgent anything less than 2 weeks from starting; cannot submit a new request less than a week prior to event; 
+
+
 Roadblocks: there's a lot of stuff to do, especially when my html isn't up to par. Still haven't started on any test automation because I'm implementing "basic infrastructure".
-
-
-Roadblocks: 
