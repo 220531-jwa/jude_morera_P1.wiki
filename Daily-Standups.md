@@ -45,3 +45,13 @@ Today:
 
 
 Roadblocks: there's a lot of stuff to do, especially when my html isn't up to par. Still haven't started on any test automation because I'm implementing "basic infrastructure".
+
+# Day 6 (6/30)
+Yesterday: 
+     1. Manager login that can see all requests
+     2. Employee can submit a grade and change status
+Today:
+     1. Manager ability to change status (i.e. approve/deny)
+     2. Include the display for available balance; this will require minor refactoring of java request object.
+Roadblocks:
+    the great unknown, encroaching ever closer...
