@@ -55,3 +55,10 @@ Today:
      2. Include the display for available balance; this will require minor refactoring of java request object.
 Roadblocks:
     the great unknown, encroaching ever closer...
+
+#Day 7 (7/1)
+Yesterday: I *think* I finished the necessary endpoints for an MVP, at least the the point I can reasonably begin testing; got the prereqs for the test automation up (Selenium, Cucumber, Junit Suite).
+
+Today: In order of priority: Testing, cobbling whatever I missed, stretch goals + appearances. (Still need add the calculating for available 'balance').
+
+Roadblocks: A bit vague on what needs to be tested; junit for each service method? DAO method? Controllers?
